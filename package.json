@@ -1,0 +1,17 @@
+{
+  "name": "edita-modern-trade-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edita Food Industries Modern Trade Availability Dashboard (Vercel + Neon Postgres)",
+  "type": "module",
+  "scripts": {
+    "db:seed": "node db/seed.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

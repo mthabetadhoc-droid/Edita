@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edita | Modern Trade Availability Console 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark bg-mode-ambient auth-locked">
+
+  <!-- =====================================================================
+       EXECUTIVE ENGLISH SPLIT-SCREEN LOGIN GATE
+       LEFT: Interactive 3D Edita Products Studio Showcase
+       RIGHT: Clean English Sign-In Panel (admin & client edita)
+       ===================================================================== -->
+  <div class="login-gate" id="loginGate" dir="ltr" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="login-split-shell">
+
+      <!-- LEFT SIDE: 3D EDITA PRODUCTS STUDIO SHOWCASE -->
+      <div class="login-3d-showcase" id="login3dStage">
+        <div class="login-3d-top">
+          <svg class="adhoc-login-svg" viewBox="0 0 360 92" xmlns="http://www.w3.org/2000/svg" aria-label="ADHOC">
+            <defs>
+              <linearGradient id="adhocLoginGrad" x1="12%" y1="6%" x2="88%" y2="96%">
+                <stop offset="0%" stop-color="#f98c1e"/>
+                <stop offset="52%" stop-color="#f05033"/>
+                <stop offset="100%" stop-color="#d81b60"/>
+              </linearGradient>
+            </defs>
+            <path d="M46 6 C23 6 6 23 6 46 C6 69 23 86 46 86 L86 86 L86 46 C86 23 69 6 46 6 Z" fill="url(#adhocLoginGrad)"/>
+            <path d="M23.5 64.5 L37.2 31.2 C39.0 26.8 44.8 26.8 46.6 31.2 L58.4 60.5 C60.2 64.8 66.2 64.8 68.0 60.5 L68.0 49.5" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="68,31.5 58.8,44.2 77.2,44.2" fill="#ffffff"/>
+            <text x="104" y="54" fill="#ffffff" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="900" font-size="45" letter-spacing="2.2">ADHOC</text>
+            <text x="106" y="77" fill="rgba(255,255,255,0.88)" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="700" font-size="14.2" letter-spacing="1.75">AMPLIFYING YOUR REACH</text>
+          </svg>
+          <span class="login-3d-badge">MODERN TRADE 2026</span>
+        </div>
+
+        <div class="login-3d-headline">
+          <h1>Edita Portfolio<br /><span>Availability Intelligence</span></h1>
+          <p>Real-time Modern Trade analytics across Chain Availability, MSL Compliance &amp; Golden Door branches.</p>
+        </div>
+
+        <!-- INTERACTIVE 3D FLOATING PRODUCT STAGE -->
+        <div class="stage-3d-viewport">
+          <div class="stage-3d-scene" id="login3dScene">
+            <div class="stage-3d-halo"></div>
+            <div class="stage-3d-ring stage-ring-outer"></div>
+            <div class="stage-3d-ring stage-ring-inner"></div>
+
+            <!-- Hero Center Packshot (Closest Z-depth) -->
+            <div class="p3d-item p3d-hero" style="--z:85px;--dur:5.6s;--delay:0s;">
+              <img src="assets/brands/molto.png" alt="Molto" />
+              <span class="p3d-tag">Molto</span>
+            </div>
+
+            <!-- Orbiting Mid-Depth 3D Packshots -->
+            <div class="p3d-item p3d-top-left" style="--z:52px;--dur:6.4s;--delay:-1.2s;">
+              <img src="assets/brands/twinkies.png" alt="Twinkies" />
+              <span class="p3d-tag">Twinkies</span>
+            </div>
+
+            <div class="p3d-item p3d-top-right" style="--z:60px;--dur:6.1s;--delay:-2.4s;">
+              <img src="assets/brands/hohos.png" alt="HOHOS" />
+              <span class="p3d-tag">HOHOS</span>
+            </div>
+
+            <div class="p3d-item p3d-mid-left" style="--z:40px;--dur:7.0s;--delay:-0.8s;">
+              <img src="assets/brands/freska.png" alt="Freska" />
+              <span class="p3d-tag">Freska</span>
+            </div>
+
+            <div class="p3d-item p3d-mid-right" style="--z:48px;--dur:6.8s;--delay:-3.1s;">
+              <img src="assets/brands/todo.png" alt="TODO" />
+              <span class="p3d-tag">TODO</span>
+            </div>
+
+            <div class="p3d-item p3d-bot-left" style="--z:32px;--dur:7.4s;--delay:-1.9s;">
+              <img src="assets/brands/bake-rolz.png" alt="Bake Rolz" />
+              <span class="p3d-tag">Bake Rolz</span>
+            </div>
+
+            <div class="p3d-item p3d-bot-right" style="--z:36px;--dur:7.2s;--delay:-2.7s;">
+              <img src="assets/brands/oniro.png" alt="Oniro" />
+              <span class="p3d-tag">Oniro</span>
+            </div>
+
+            <!-- Glowing 3D Studio Floor Reflection -->
+            <div class="stage-3d-pedestal"></div>
+          </div>
+        </div>
+
+        <div class="login-3d-stats">
+          <div class="l3d-stat"><strong>17</strong><span>Brands</span></div>
+          <div class="l3d-stat"><strong>41</strong><span>Chains</span></div>
+          <div class="l3d-stat"><strong>42</strong><span>Golden Door Branches</span></div>
+          <div class="l3d-stat"><strong>23,113</strong><span>Records</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE: ENGLISH SIGN-IN PANEL -->
+      <div class="login-panel-right">
+        <div class="login-card-inner">
+          <div class="login-edita-header">
+            <div class="login-edita-orb">
+              <img src="assets/brands/edita-logo.png" alt="Edita" />
+            </div>
+            <div>
+              <div class="login-kicker">EDITA FOOD INDUSTRIES</div>
+              <h2 id="loginTitle">Welcome Back</h2>
+            </div>
+          </div>
+
+          <p class="login-subtitle">Sign in with your account credentials to access the Modern Trade Availability Dashboard.</p>
+
+          <form id="loginForm" class="login-form" autocomplete="off">
+            <div class="login-field">
+              <label for="loginUsername">Username</label>
+              <input type="text" id="loginUsername" placeholder="Enter your username" required autofocus />
+            </div>
+
+            <div class="login-field">
+              <label for="loginPassword">Password</label>
+              <div class="pass-input-wrap">
+                <input type="password" id="loginPassword" placeholder="Enter your password" required />
+                <button type="button" id="btnTogglePass" class="btn-toggle-pass" aria-label="Toggle password visibility">👁</button>
+              </div>
+            </div>
+
+            <div class="login-error" id="loginError" role="alert"></div>
+
+            <button type="submit" class="btn-login-submit" id="btnLoginSubmit">
+              <span>Sign In</span>
+              <span>→</span>
+            </button>
+          </form>
+
+          <div class="login-footer-note">
+            <span>Protected Executive Workspace</span>
+            <span>•</span>
+            <span>2026 Edition</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       AMBIENT SAPPHIRE STAGE + FLOATING OFFICIAL EDITA BRAND PACKSHOTS
+       ===================================================================== -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="dynamic-brand-aura" id="dynamicBrandAura"></div>
+    <div class="bg-grid-pattern"></div>
+
+    <div class="bg-brand-collage" id="bgBrandCollage">
+      <div class="bg-pack bg-pack-1" style="--glow:#3b82f6;--delay:0s;--dur:22s;"><img src="assets/brands/molto.png" alt="" /></div>
+      <div class="bg-pack bg-pack-2" style="--glow:#e11d48;--delay:-4s;--dur:25s;"><img src="assets/brands/hohos.png" alt="" /></div>
+      <div class="bg-pack bg-pack-3" style="--glow:#f59e0b;--delay:-8s;--dur:21s;"><img src="assets/brands/twinkies.png" alt="" /></div>
+      <div class="bg-pack bg-pack-4" style="--glow:#8b5cf6;--delay:-12s;--dur:26s;"><img src="assets/brands/todo.png" alt="" /></div>
+      <div class="bg-pack bg-pack-5" style="--glow:#ef4444;--delay:-6s;--dur:24s;"><img src="assets/brands/freska.png" alt="" /></div>
+      <div class="bg-pack bg-pack-6" style="--glow:#f59e0b;--delay:-10s;--dur:27s;"><img src="assets/brands/bake-rolz.png" alt="" /></div>
+      <div class="bg-pack bg-pack-7" style="--glow:#ea580c;--delay:-15s;--dur:23s;"><img src="assets/brands/bake-stix.png" alt="" /></div>
+      <div class="bg-pack bg-pack-8" style="--glow:#0ea5e9;--delay:-2s;--dur:28s;"><img src="assets/brands/oniro.png" alt="" /></div>
+      <div class="bg-pack bg-pack-9" style="--glow:#ec4899;--delay:-9s;--dur:24s;"><img src="assets/brands/assourted.png" alt="" /></div>
+      <div class="bg-pack bg-pack-10" style="--glow:#ca8a04;--delay:-13s;--dur:22s;"><img src="assets/brands/oniro-teabix.png" alt="" /></div>
+    </div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- =====================================================================
+       KNOXA-STYLE EXECUTIVE CONSOLE SHELL
+       Physical Layout: ADHOC Logo on LEFT, Edita on RIGHT (Always!)
+       ===================================================================== -->
+  <div class="console-shell" id="consoleShell">
+
+    <!-- COLLAPSIBLE NAVIGATION SIDEBAR (Always anchored on the Physical LEFT!) -->
+    <aside class="console-sidebar" id="consoleSidebar" aria-label="Console Navigation">
+      <div class="sidebar-top-group">
+      <!-- 4 CORE DASHBOARD TABS (EXACT REQUESTED ORDER) -->
+      <div class="sb-section">
+        <div class="sb-section-title" data-i18n="sbNavTitle">لوحات التحليل • WORKSPACE</div>
+        <nav class="sb-nav" role="tablist">
+          <button class="sb-nav-item active" data-tab="original" role="tab" aria-selected="true">
+            <span class="sb-ico">✦</span>
+            <span class="sb-item-text">
+              <span class="sb-item-title" data-i18n="tabOriginalTitle">Original الشامل</span>
+              <span class="sb-item-sub" data-i18n="tabOriginalSub">السلاسل + MSL + جولدن دور</span>
+            </span>
+            <span class="sb-badge" id="tabBadgeOriginal">--%</span>
+          </button>
+
+          <button class="sb-nav-item" data-tab="chain" role="tab" aria-selected="false">
+            <span class="sb-ico">🏪</span>
+            <span class="sb-item-text">
+              <span class="sb-item-title" data-i18n="tabChainTitle">Chain Availability</span>
+              <span class="sb-item-sub" data-i18n="tabChainSub">تواجد البراندات بالسلاسل</span>
+            </span>
+            <span class="sb-badge" id="tabBadgeChain">--%</span>
+          </button>
+
+          <button class="sb-nav-item" data-tab="msl" role="tab" aria-selected="false">
+            <span class="sb-ico">📋</span>
+            <span class="sb-item-text">
+              <span class="sb-item-title" data-i18n="tabMslTitle">MSL Availability</span>
+              <span class="sb-item-sub" data-i18n="tabMslSub">تواجد البراندات بالـ MSL</span>
+            </span>
+            <span class="sb-badge" id="tabBadgeMsl">--%</span>
+          </button>
+
+          <button class="sb-nav-item" data-tab="goldendoor" role="tab" aria-selected="false">
+            <span class="sb-ico">🏆</span>
+            <span class="sb-item-text">
+              <span class="sb-item-title" data-i18n="tabGdTitle">Golden Door</span>
+              <span class="sb-item-sub" data-i18n="tabGdSub">جولدن دور بالسلاسل والفروع</span>
+            </span>
+            <span class="sb-badge" id="tabBadgeGd">--%</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- QUICK CATEGORY JUMP FILTERS -->
+      <div class="sb-section sb-cats-section">
+        <div class="sb-section-title" data-i18n="sbCatsTitle">الفئات • CATEGORIES</div>
+        <div class="sb-cat-list" id="sidebarCategoryList"></div>
+      </div>
+      </div>
+
+      <!-- SIDEBAR BOTTOM COVERAGE WIDGET + COLLAPSE BUTTON -->
+      <div class="sidebar-bottom">
+        <div class="sb-coverage-box">
+          <div class="sb-cov-row">
+            <span data-i18n="sbDataScope">نطاق البيانات</span>
+            <strong id="sbCoveragePct">100%</strong>
+          </div>
+          <div class="sb-cov-bar"><div class="sb-cov-fill" id="sbCoverageFill" style="width:100%"></div></div>
+          <div class="sb-cov-sub"><span id="totalRecordsBadge">23,113</span> <span data-i18n="recordsLbl">سجل تحليلي</span></div>
+        </div>
+
+        <button id="btnCollapseSidebar" class="sb-collapse-btn" title="طي / توسيع القائمة الجانبية">
+          <span class="collapse-arrow">⇄</span>
+          <span class="sb-label" data-i18n="collapseSidebar">طي القائمة الجانبية</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONSOLE WORKSPACE -->
+    <div class="console-workspace">
+
+      <!-- ===================================================================
+           ALWAYS-STICKY TOP COMMAND BAR
+           Physical Left: Large Razor-Sharp Vector ADHOC Logo
+           Center: Controls (Filters, AR/EN, Moon/Sun, BG, Export Excel, PDF)
+           Physical Right: Edita Brand Header
+           =================================================================== -->
+      <div class="sticky-topbar" id="stickyTopbar">
+        <!-- ROW 1: PURE SYMMETRICAL CO-BRAND HEADER (ADHOC FAR LEFT | EDITA FAR RIGHT) -->
+        <div class="topbar-brand-bar" dir="ltr">
+          <!-- PHYSICAL LEFT: LARGE RAZOR-SHARP VECTOR ADHOC LOGO -->
+          <div class="header-adhoc-wrap" title="ADHOC — Amplifying Your Reach">
+            <svg class="adhoc-vector-logo" viewBox="0 0 360 92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ADHOC Amplifying Your Reach">
+              <defs>
+                <linearGradient id="adhocDropGrad" x1="12%" y1="6%" x2="88%" y2="96%">
+                  <stop offset="0%" stop-color="#f98c1e"/>
+                  <stop offset="52%" stop-color="#f05033"/>
+                  <stop offset="100%" stop-color="#d81b60"/>
+                </linearGradient>
+              </defs>
+              <path d="M46 6 C23 6 6 23 6 46 C6 69 23 86 46 86 L86 86 L86 46 C86 23 69 6 46 6 Z" fill="url(#adhocDropGrad)"/>
+              <path d="M23.5 64.5 L37.2 31.2 C39.0 26.8 44.8 26.8 46.6 31.2 L58.4 60.5 C60.2 64.8 66.2 64.8 68.0 60.5 L68.0 49.5"
+                    fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="68,31.5 58.8,44.2 77.2,44.2" fill="#ffffff"/>
+              <text x="104" y="54" class="adhoc-wordmark" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="900" font-size="45" letter-spacing="2.2">ADHOC</text>
+              <text x="106" y="77" class="adhoc-tagline" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="700" font-size="14.2" letter-spacing="1.75">AMPLIFYING YOUR REACH</text>
+            </svg>
+          </div>
+
+          <!-- PHYSICAL RIGHT: EDITA BRAND IDENTITY + MOBILE MENU -->
+          <div class="header-edita-wrap">
+            <div class="topbar-title-block">
+              <div class="topbar-kicker">
+                <span class="live-dot"></span>
+                <span>EDITA • MODERN TRADE 2026</span>
+              </div>
+              <h1 id="topbarPageTitle" data-i18n="appTitle">لوحة تحليلات تواجد براندات إيديتا</h1>
+            </div>
+            <div class="header-edita-orb" title="Edita Food Industries">
+              <img src="assets/brands/edita-logo.png" alt="Edita" />
+            </div>
+            <button id="btnMobileMenu" class="icon-pill-btn mobile-only" aria-label="Menu">☰</button>
+          </div>
+        </div>
+
+        <!-- ROW 2: ALWAYS-VISIBLE CONTROLS -->
+        <div class="topbar-actions-bar">
+          <div class="topbar-controls-center">
+            <button id="btnToggleFilters" class="btn-filter-toggle is-open" aria-expanded="true">
+              <svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+              <span data-i18n="filtersBtn">الفلاتر</span>
+              <span class="filter-count-badge" id="activeFilterCount">0</span>
+              <span class="filter-chevron">▾</span>
+            </button>
+
+            <div class="segmented-control lang-switcher" role="group" aria-label="Language">
+              <button class="seg-btn active" data-lang="ar">عربي</button>
+              <button class="seg-btn" data-lang="en">EN</button>
+            </div>
+
+            <div class="segmented-control theme-switcher" role="group" aria-label="Theme">
+              <button class="seg-btn theme-icon-btn active" data-theme="dark" title="الوضع الليلي • Dark Mode" aria-label="Dark Mode">
+                <svg class="ico-svg" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+                </svg>
+              </button>
+              <button class="seg-btn theme-icon-btn" data-theme="light" title="الوضع النهاري • Light Mode" aria-label="Light Mode">
+                <svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
+                  <line x1="12" y1="2" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22"/>
+                  <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"/><line x1="17.3" y1="17.3" x2="19.07" y2="19.07"/>
+                  <line x1="2" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22" y2="12"/>
+                  <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"/><line x1="17.3" y1="6.7" x2="19.07" y2="4.93"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="segmented-control bg-switcher" title="صور البراندات في الخلفية">
+              <button class="seg-btn bg-mode-btn active" data-mode="ambient" data-i18n="bgBalanced">متوازن</button>
+              <button class="seg-btn bg-mode-btn" data-mode="vivid" data-i18n="bgVivid">بارز</button>
+              <button class="seg-btn bg-mode-btn" data-mode="minimal" data-i18n="bgMinimal">هادئ</button>
+            </div>
+
+            <button id="btnExportXlsx" class="btn-export btn-export-excel" title="Export Excel (.xlsx)">
+              <svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Export Excel</span>
+            </button>
+
+            <button id="btnExportPdf" class="btn-export btn-export-pdf" title="Print / Save PDF">
+              <svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>
+              </svg>
+              <span>PDF</span>
+            </button>
+
+            <div class="user-session-pill" id="userSessionPill">
+              <span class="user-role-dot"></span>
+              <span id="currentUserName">Admin</span>
+              <button type="button" id="btnLogout" class="btn-logout" title="تسجيل الخروج • Sign Out">⎋</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLLAPSIBLE STICKY MULTI-SELECT FILTER DRAWER (Classification ALWAYS visible!) -->
+        <section class="filter-drawer" id="filterDrawer" aria-label="Multi-Select Filters">
+          <div class="filter-grid" id="multiFilterGrid"></div>
+          <div class="filter-footer-row">
+            <div class="active-chips" id="activeFilterChips"></div>
+            <button id="btnResetFilters" class="btn-reset">
+              <span>↺</span> <span data-i18n="resetFilters">إعادة تعيين الكل</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- SCROLLABLE CONSOLE CANVAS -->
+      <div class="workspace-body">
+        <div class="spotlight-hint-bar">
+          <span class="hint-spark">✦</span>
+          <span id="hintText"></span>
+        </div>
+
+        <main id="dashboardContent" class="dashboard-main"></main>
+
+        <footer class="app-footer" dir="ltr">
+          <div class="footer-brand-row">
+            <svg class="adhoc-footer-svg" viewBox="0 0 360 92" xmlns="http://www.w3.org/2000/svg" aria-label="ADHOC">
+              <path d="M46 6 C23 6 6 23 6 46 C6 69 23 86 46 86 L86 86 L86 46 C86 23 69 6 46 6 Z" fill="url(#adhocDropGrad)"/>
+              <path d="M23.5 64.5 L37.2 31.2 C39.0 26.8 44.8 26.8 46.6 31.2 L58.4 60.5 C60.2 64.8 66.2 64.8 68.0 60.5 L68.0 49.5" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="68,31.5 58.8,44.2 77.2,44.2" fill="#ffffff"/>
+              <text x="104" y="54" class="adhoc-wordmark" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="900" font-size="45" letter-spacing="2.2">ADHOC</text>
+              <text x="106" y="77" class="adhoc-tagline" font-family="'Montserrat','Plus Jakarta Sans',sans-serif" font-weight="700" font-size="14.2" letter-spacing="1.75">AMPLIFYING YOUR REACH</text>
+            </svg>
+          </div>
+          <div data-i18n="footerCopy">Edita Food Industries • Modern Trade Availability Console 2026</div>
+          <div class="footer-brand-row">
+            <span style="font-weight:800;color:var(--text-strong)">Edita</span>
+            <img src="assets/brands/edita-logo.png" alt="Edita" class="footer-edita" />
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING 3D BRAND SPOTLIGHT POPOVER (Triggers on Brand Hover) -->
+  <div id="brandSpotlight" class="brand-spotlight" role="tooltip" aria-hidden="true">
+    <div class="spotlight-border-glow"></div>
+    <div class="spotlight-inner">
+      <div class="spotlight-hero">
+        <div class="spotlight-aura" id="spotAura"></div>
+        <div class="spotlight-shine"></div>
+        <img id="spotImg" src="" alt="" class="spotlight-packshot" />
+        <span class="spotlight-cat-pill" id="spotCategory">Category</span>
+      </div>
+      <div class="spotlight-body">
+        <div class="spotlight-header-row">
+          <div>
+            <h3 id="spotBrandName">Brand</h3>
+            <div class="spotlight-context" id="spotContext">Overall Performance</div>
+          </div>
+          <div class="spotlight-ring-wrap">
+            <svg class="spot-ring" viewBox="0 0 64 64">
+              <circle class="spot-ring-bg" cx="32" cy="32" r="26" />
+              <circle class="spot-ring-fg" id="spotRingFg" cx="32" cy="32" r="26" />
+            </svg>
+            <div class="spot-ring-val" id="spotPrimaryPct">0%</div>
+          </div>
+        </div>
+        <div class="spotlight-metrics" id="spotMetrics"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING INTERACTIVE CHART TOOLTIP -->
+  <div id="chartTooltip" class="chart-tooltip" aria-hidden="true"></div>
+
+  <script src="data.js"></script>
+  <script src="xlsx-exporter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
